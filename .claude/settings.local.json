@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import keyboard\")",
+      "Bash(echo \"EXIT:$?\")",
+      "Bash(where python3:*)",
+      "Bash(where py:*)",
+      "Read(//c/Users/EGoerenek/AppData/Local/Programs/Python//**)",
+      "Bash(ls /c/Python*)",
+      "Bash(py --version)",
+      "Bash(/c/Users/EGoerenek/AppData/Local/Programs/Python/Python312/python.exe -c 'import keyboard; print\\('\\\\''keyboard OK'\\\\''\\)')",
+      "Bash(/c/Users/EGoerenek/AppData/Local/Programs/Python/Python312/python.exe -c 'import tkinter; print\\('\\\\''tkinter OK'\\\\''\\)')",
+      "Bash(/c/Users/EGoerenek/AppData/Local/Programs/Python/Python312/python.exe -m pip install keyboard)",
+      "Bash(/c/Users/EGoerenek/AppData/Local/Programs/Python/Python312/python.exe -c 'import keyboard; import tkinter; import json; import os; print\\('\\\\''Alle Module OK'\\\\''\\)')"
+    ]
+  }
+}
